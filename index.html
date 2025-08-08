@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Do Nothing App</title>
+  <link rel="stylesheet" href="style.css"> <!-- Link to CSS -->
+</head>
+<body>
+
+  <main>
+    <h1>🫥 Do Nothing App</h1>
+    <p>Welcome. There's nothing to do here.</p>
+
+    <button id="main-button">Click Me</button>
+
+    <p id="message"></p>
+    <p id="achievement"></p>
+  </main>
+
+  <div id="achievements-section" style="display: none;">
+  <h2>🏆 Achievements Unlocked</h2>
+ <ul id="achievements-list">
+  <li id="ach1" style="display:none">🥉 Level 1 Achievement</li>
+  ...
+  <li id="cert-achievement" style="display:none">
+  🪪 Useless Achievement Certificate — 
+  <a id="certificate-link" href="certificate.html" target="_blank">Click me to view & download</a>
+</li>
+</ul>
+
+
+</div>
+  
+  <!-- Script loaded last -->
+  <script src="script.js"></script>
+  
+</body>
+</html>
+
